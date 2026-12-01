@@ -2,7 +2,7 @@
  "heartbeat": "2026-11-30",
  "sources": {
   "anthropic": {
-   "changed": "2026-11-25",
+   "changed": "2026-12-01",
    "count": 22,
    "error": null,
    "since": "2026-11-22",
@@ -44,14 +44,14 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-11-25",
+   "changed": "2026-12-01",
    "count": 156,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
   },
   "vertex": {
-   "changed": "2026-11-22",
+   "changed": "2026-12-01",
    "count": 54,
    "error": null,
    "since": "2026-11-22",
@@ -65,7 +65,7 @@
    "state": "diff"
   },
   "xai": {
-   "changed": "2026-11-27",
+   "changed": "2026-12-01",
    "count": 0,
    "error": null,
    "since": "2026-11-22",

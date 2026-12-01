@@ -3400,22 +3400,22 @@
    "id": "54cdf2f02fb4a971",
    "source": "vertex",
    "kind": "parsed",
-   "title": "Model retirement 2026-11-19: gemini-3.6-flash",
+   "title": "Model retirement 2027-01-28: gemini-3.6-flash",
    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/model-versions",
    "announced": null,
-   "shutdown": "2026-11-19",
+   "shutdown": "2027-01-28",
    "affected": [
     "gemini-3.6-flash"
    ],
-   "replacement": "gemini-3.8-flash",
+   "replacement": "gemini-4-hydrogen",
    "status": null,
    "links": [
     "gemini-3.6-flash: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-6-flash.md.txt",
-    "gemini-3.8-flash: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash.md.txt"
+    "gemini-4-hydrogen: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-hydrogen.md.txt"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": true,
    "seen_at": null
   },
@@ -3960,15 +3960,15 @@
    "affected": [
     "gemini-3.7-flash"
    ],
-   "replacement": "gemini-3.8-flash",
+   "replacement": "gemini-4-hydrogen",
    "status": null,
    "links": [
     "gemini-3.7-flash: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-7-flash.md.txt",
-    "gemini-3.8-flash: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/3-8-flash.md.txt"
+    "gemini-4-hydrogen: https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/gemini/4-hydrogen.md.txt"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": true,
    "seen_at": null
   },
@@ -7472,12 +7472,12 @@
    "affected": [
     "gpt-5.3-codex"
    ],
-   "replacement": "gpt-6-sol",
+   "replacement": "gpt-6.2-sol",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -7534,12 +7534,12 @@
     "gpt-5.1",
     "gpt-5.1-2025-11-13"
    ],
-   "replacement": "gpt-6-sol",
+   "replacement": "gpt-6.2-sol",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8024,12 +8024,12 @@
     "gpt-5-pro",
     "gpt-5-pro-2025-10-06"
    ],
-   "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
+   "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8045,12 +8045,12 @@
     "gpt-5",
     "gpt-5-2025-08-07"
    ],
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8066,12 +8066,12 @@
     "o3-pro",
     "o3-pro-2025-06-10"
    ],
-   "replacement": "gpt-6.1-sol (reasoning.mode: pro) in the Responses API",
+   "replacement": "gpt-6.2-sol (reasoning.mode: pro) in the Responses API",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8129,12 +8129,12 @@
     "o3",
     "o3-2025-04-16"
    ],
-   "replacement": "gpt-6.1-sol",
+   "replacement": "gpt-6.2-sol",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8159,26 +8159,74 @@
    "seen_at": null
   },
   {
+   "id": "07bfa96a16f29c78",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Shutdown 2026-11-30: Evals API and dashboard, Datasets, prompt optimizer, and graders for eval workflows",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-06-03",
+   "shutdown": "2026-11-30",
+   "affected": [
+    "Evals API and dashboard",
+    "Datasets",
+    "prompt optimizer",
+    "and graders for eval workflows"
+   ],
+   "replacement": "Promptfoo. Fine-tuning",
+   "status": null,
+   "links": [
+    "Promptfoo: https://developers.openai.com/api/docs/guides/evals",
+    "Fine-tuning: https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
+   ],
+   "text": null,
+   "first_seen": "2026-12-01",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-01T06:40:31Z"
+  },
+  {
    "id": "27950fc17033ee61",
    "source": "openai",
    "kind": "parsed",
-   "title": "Feature/endpoint shutdown 2026-11-30: Agent Builder",
+   "title": "Shutdown 2026-11-30: Agent Builder",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "announced": "2026-06-03",
    "shutdown": "2026-11-30",
    "affected": [
     "Agent Builder"
    ],
-   "replacement": "Agents SDK or ChatGPT Workspace Agents. Migration guide. ChatKit remains available.",
-   "status": "Deprecated",
+   "replacement": "Agents SDK or ChatGPT Workspace Agents",
+   "status": null,
    "links": [
-    "Migration guide: https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
+    "Agents SDK or ChatGPT Workspace Agents: https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
+  },
+  {
+   "id": "32aab88f8c8bdcb8",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Shutdown 2026-11-30: /v1/prompts and reusable prompt objects",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-06-03",
+   "shutdown": "2026-11-30",
+   "affected": [
+    "/v1/prompts"
+   ],
+   "replacement": "Move prompts into code",
+   "status": null,
+   "links": [
+    "Move prompts into code: https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object"
+   ],
+   "text": null,
+   "first_seen": "2026-12-01",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-01T06:40:31Z"
   },
   {
    "id": "8bc5a04f9d3d4d72",
@@ -8229,7 +8277,7 @@
    "id": "87d3e9c520490afb",
    "source": "openai",
    "kind": "parsed",
-   "title": "Model shutdown 2026-12-01: chatgpt-image-latest",
+   "title": "Shutdown 2026-12-01: chatgpt-image-latest",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "announced": "2026-06-02",
    "shutdown": "2026-12-01",
@@ -8237,11 +8285,11 @@
     "chatgpt-image-latest"
    ],
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-   "status": "Deprecated",
+   "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8249,7 +8297,7 @@
    "id": "b6db26731d7a128b",
    "source": "openai",
    "kind": "parsed",
-   "title": "Model shutdown 2026-12-01: gpt-image-1.5, gpt-image-1.5-2025-12-16",
+   "title": "Shutdown 2026-12-01: gpt-image-1.5, gpt-image-1.5-2025-12-16",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "announced": "2026-06-02",
    "shutdown": "2026-12-01",
@@ -8258,11 +8306,11 @@
     "gpt-image-1.5-2025-12-16"
    ],
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-   "status": "Deprecated",
+   "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -8270,7 +8318,7 @@
    "id": "e8a643d5a42296cb",
    "source": "openai",
    "kind": "parsed",
-   "title": "Model shutdown 2026-12-01: gpt-image-1-mini",
+   "title": "Shutdown 2026-12-01: gpt-image-1-mini",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "announced": "2026-06-02",
    "shutdown": "2026-12-01",
@@ -8278,11 +8326,11 @@
     "gpt-image-1-mini"
    ],
    "replacement": "gpt-image-2.6-sunburst or gpt-image-2.6-flare",
-   "status": "Deprecated",
+   "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -9234,12 +9282,14 @@
    "affected": [
     "dall-e-2"
    ],
-   "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
+   "replacement": "Image generation guide",
    "status": null,
-   "links": [],
+   "links": [
+    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation"
+   ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
@@ -9254,12 +9304,14 @@
    "affected": [
     "dall-e-3"
    ],
-   "replacement": "gpt-image-2, gpt-image-1, or gpt-image-1-mini",
+   "replacement": "Image generation guide",
    "status": null,
-   "links": [],
+   "links": [
+    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation"
+   ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-01",
    "baseline": false,
    "seen_at": null
   },
