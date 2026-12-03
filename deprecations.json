@@ -1,6 +1,66 @@
 {
  "records": [
   {
+   "id": "6e724c7fd972a4e2",
+   "source": "gemini",
+   "kind": "parsed",
+   "title": "Model shutdown 2026-12-15: gemini-4-argon",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": "2026-12-15",
+   "affected": [
+    "gemini-4-argon"
+   ],
+   "replacement": "gemini-4-carbon (gemini-4-argon is deprecated. Effective December 15, 2026, API requests will automatically route to gemini-4-carbon. Consider gemini-4-neon for faster responses.)",
+   "status": null,
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-03",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-03T07:14:48Z"
+  },
+  {
+   "id": "6c9ba6a101f1f7af",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-06-01: gpt-live-1",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-12-01",
+   "shutdown": "2027-06-01",
+   "affected": [
+    "gpt-live-1"
+   ],
+   "replacement": "gpt-live-1.1",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-03",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-03T07:14:48Z"
+  },
+  {
+   "id": "9508472e36757c4a",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-06-01: gpt-realtime-2",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-12-01",
+   "shutdown": "2027-06-01",
+   "affected": [
+    "gpt-realtime-2"
+   ],
+   "replacement": "gpt-realtime-2.1",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-03",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-03T07:14:48Z"
+  },
+  {
    "id": "0b965e2f4b29d014",
    "source": "xai",
    "kind": "raw",
@@ -4003,12 +4063,12 @@
    "affected": [
     "gemini-2.5-flash"
    ],
-   "replacement": "gemini-3.5-flash-lite (gemini-2.5-flash is no longer available in Google AI Studio; effective December 1, 2026, API requests to gemini-2.5-flash will automatically route to gemini-3.5-flash-lite)",
+   "replacement": "gemini-3.5-flash-lite (gemini-2.5-flash is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.5-flash-lite.)",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },
@@ -5614,12 +5674,12 @@
    "affected": [
     "gemini-2.5-flash-native-audio-preview-12-2025"
    ],
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },
@@ -5858,12 +5918,12 @@
    "affected": [
     "gemini-live-2.5-flash-preview"
    ],
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },
@@ -6020,12 +6080,12 @@
    "affected": [
     "gemini-2.5-flash-preview-09-2025"
    ],
-   "replacement": "gemini-3.6-flash",
+   "replacement": "gemini-3.5-flash-lite",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },
@@ -6449,12 +6509,12 @@
    "affected": [
     "gemini-2.5-pro"
    ],
-   "replacement": "gemini-3.8-flash (gemini-2.5-pro is no longer available in Google AI Studio; effective December 1, 2026, API requests to gemini-2.5-pro will automatically route to gemini-3.8-flash)",
+   "replacement": "gemini-3.8-flash (gemini-2.5-pro is deprecated and is no longer available in Google AI Studio. Effective December 1, 2026, the endpoint automatically routes API requests to gemini-3.8-flash.)",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },
@@ -7128,12 +7188,12 @@
    "affected": [
     "gemini-2.0-flash-live-001"
    ],
-   "replacement": "gemini-3.8-live",
+   "replacement": "gemini-4-live",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-03",
    "baseline": true,
    "seen_at": null
   },

@@ -30,8 +30,8 @@
    "state": "ok"
   },
   "gemini": {
-   "changed": "2026-11-22",
-   "count": 56,
+   "changed": "2026-12-03",
+   "count": 57,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
@@ -44,8 +44,8 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-12-01",
-   "count": 156,
+   "changed": "2026-12-03",
+   "count": 158,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
