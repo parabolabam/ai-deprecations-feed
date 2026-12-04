@@ -2,7 +2,7 @@
  "heartbeat": "2026-11-30",
  "sources": {
   "anthropic": {
-   "changed": "2026-12-01",
+   "changed": "2026-12-04",
    "count": 22,
    "error": null,
    "since": "2026-11-22",
