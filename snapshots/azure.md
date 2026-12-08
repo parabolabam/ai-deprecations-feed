@@ -1,4 +1,4 @@
-# Model retirement schedule - Microsoft Foundry | Microsoft Learn
+# Model retirement schedule - Microsoft Foundry
 This article lists the retirement schedule for Foundry Models, including the current lifecycle stage, retirement date, and suggested replacement. Use it to plan migrations before a model is deprecated or retired. For details on what each lifecycle stage means and how notifications work, see [Microsoft Foundry Models lifecycle and support policy](model-retirements).
 The **Replacement** column identifies Microsoft's recommended replacement and, where supported, the target for automatic upgrades at retirement. You don't need to wait for a replacement to be listed before evaluating or manually migrating to another compatible model. Evaluate available models using your application and data, comparing quality, latency, and cost. For selection criteria and the full migration process, see [Model migration process](../../foundry-models/concepts/model-migration).
 ## Foundry Models sold by Azure
@@ -117,13 +117,13 @@ Unless explicitly stated, training retires no earlier than the base model retire
 ### Cohere
 | Model | Version | Lifecycle | Retirement date | Replacement |
 | --- | --- | --- | --- | --- |
-| Cohere-Embed-V5-Fast | 1 | Preview | 2027-01-23 | — |
-| Cohere-Embed-V5-Pro | 1 | Preview | 2027-01-23 | — |
-| Cohere-parse-v5 | 1 | Preview | 2026-12-15 | — |
+| Cohere-Embed-V5-Fast | 1 | GA | 2027-08-10 | — |
+| Cohere-Embed-V5-Pro | 1 | GA | 2027-08-10 | — |
+| Cohere-parse-v5 | 1 | Preview | 2027-01-15 | — |
 | Cohere-rerank-v4.0-fast | 1 | GA | 2027-09-14 | Cohere-rerank-v5-fast |
 | Cohere-rerank-v4.0-pro | 1 | GA | 2027-09-14 | Cohere-rerank-v5-pro |
-| Cohere-rerank-v5-fast | 1 | Preview | 2027-02-12 | — |
-| Cohere-rerank-v5-pro | 1 | Preview | 2027-02-12 | — |
+| Cohere-rerank-v5-fast | 1 | GA | 2027-08-10 | — |
+| Cohere-rerank-v5-pro | 1 | GA | 2027-08-10 | — |
 | cohere-command-a | 1 | GA | 2027-02-15 | coherelabs-command-a-plus-05-2026-fp8^1^, coherelabs-command-a-plus-05-2026-bf16^1^, coherelabs-command-a-plus-05-2026-w4a4^1^ |
 | Cohere-command-a-plus-05-2026 | 1 | Preview | 2026-10-16 | coherelabs-command-a-plus-05-2026-fp8^1^, coherelabs-command-a-plus-05-2026-bf16^1^, coherelabs-command-a-plus-05-2026-w4a4^1^ |
 | embed-v-4-0 | 1 | GA | 2027-06-01 | Coher-embed-v5-fast, Cohere-embed-v5-pro |
@@ -134,10 +134,10 @@ Unless explicitly stated, training retires no earlier than the base model retire
 | DeepSeek-V3.2 | 1 | GA | 2027-11-02 | DeepSeek-V4.1-Flash |
 | DeepSeek-V3.2-Speciale | 1 | GA | 2027-11-01 | DeepSeek-V4-Pro |
 | DeepSeek-V4-Flash | 2026-04-23 | GA | 2028-02-22 | DeepSeek-V4-Flash-0731 |
-| DeepSeek-V4-Flash-0731 | 2026-07-31 | Preview | 2026-12-03 | — |
+| DeepSeek-V4-Flash-0731 | 2026-07-31 | Preview | 2027-03-06 | — |
 | DeepSeek-V4-Pro | 2026-04-23 | GA | 2028-02-22 | — |
 | DeepSeek-V4-Pro-0813 | 2026-08-13 | Preview | 2026-12-15 | — |
-| DeepSeek-V4.1-Flash | 2026-09-10 | Preview | 2026-12-15 | — |
+| DeepSeek-V4.1-Flash | 2026-09-10 | Preview | 2027-03-06 | — |
 | DeepSeek-V4.1-Flash-1017 | 2026-10-17 | Preview | 2027-03-06 | — |
 ### Meta
 | Model | Version | Lifecycle | Retirement date | Replacement |

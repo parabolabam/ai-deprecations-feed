@@ -1,6 +1,109 @@
 {
  "records": [
   {
+   "id": "18b6d022b6e8bda0",
+   "source": "gemini",
+   "kind": "parsed",
+   "title": "Model shutdown 2026-12-15: lyria-realtime-exp",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": "2026-12-15",
+   "affected": [
+    "lyria-realtime-exp"
+   ],
+   "replacement": "None (lyria-realtime-exp and the Live Music API BidiGenerateMusic endpoint will shut down on December 15, 2026, with no automatic rerouting. For non-real-time music generation, see lyria-3.5 and lyria-3-clip-preview.)",
+   "status": null,
+   "links": [
+    "lyria-3.5: https://aistudio.google.com/docs/models/lyria-3.5",
+    "lyria-3-clip-preview: https://aistudio.google.com/docs/models/lyria-3-clip-preview"
+   ],
+   "text": null,
+   "first_seen": "2026-12-08",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-08T18:21:05Z"
+  },
+  {
+   "id": "1bc53016112bcfbf",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-08-10: Cohere: Cohere-rerank-v5-fast 1",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-08-10",
+   "affected": [
+    "Cohere-rerank-v5-fast 1"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-08",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-08T18:21:05Z"
+  },
+  {
+   "id": "31a2f6f2ece99ebf",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-08-10: Cohere: Cohere-Embed-V5-Fast 1",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-08-10",
+   "affected": [
+    "Cohere-Embed-V5-Fast 1"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-08",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-08T18:21:05Z"
+  },
+  {
+   "id": "431136e3f6edbf8d",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-08-10: Cohere: Cohere-Embed-V5-Pro 1",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-08-10",
+   "affected": [
+    "Cohere-Embed-V5-Pro 1"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-08",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-08T18:21:05Z"
+  },
+  {
+   "id": "5a870c715c0e1749",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-08-10: Cohere: Cohere-rerank-v5-pro 1",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-08-10",
+   "affected": [
+    "Cohere-rerank-v5-pro 1"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-08",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-08T18:21:05Z"
+  },
+  {
    "id": "6e724c7fd972a4e2",
    "source": "gemini",
    "kind": "parsed",
@@ -1718,10 +1821,10 @@
    "id": "0f545b49797ceb75",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-15: DeepSeek: DeepSeek-V4.1-Flash 2026-09-10",
+   "title": "Model retirement 2027-03-06: DeepSeek: DeepSeek-V4.1-Flash 2026-09-10",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-15",
+   "shutdown": "2027-03-06",
    "affected": [
     "DeepSeek-V4.1-Flash 2026-09-10"
    ],
@@ -1730,7 +1833,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -2522,12 +2625,12 @@
    "affected": [
     "imagen-4.0-fast-generate-001"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -3156,12 +3259,12 @@
    "affected": [
     "imagen-3.0-generate-002"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -3427,12 +3530,12 @@
    "affected": [
     "imagen-4.0-ultra-generate-preview-06-06"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -3696,12 +3799,12 @@
    "affected": [
     "imagen-4.0-generate-preview-06-06"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -3758,12 +3861,12 @@
    "affected": [
     "imagen-4.0-ultra-generate-001"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -3900,12 +4003,12 @@
    "affected": [
     "gemini-2.0-flash-preview-image-generation"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -5312,12 +5415,12 @@
    "affected": [
     "gemini-3.1-flash-image-preview"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -5687,10 +5790,10 @@
    "id": "b6059a1d6d58bcb2",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-03: DeepSeek: DeepSeek-V4-Flash-0731 2026-07-31",
+   "title": "Model retirement 2027-03-06: DeepSeek: DeepSeek-V4-Flash-0731 2026-07-31",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-03",
+   "shutdown": "2027-03-06",
    "affected": [
     "DeepSeek-V4-Flash-0731 2026-07-31"
    ],
@@ -5699,7 +5802,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -5849,10 +5952,10 @@
    "id": "b9c93205f99b4536",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-15: Cohere: Cohere-parse-v5 1",
+   "title": "Model retirement 2027-01-15: Cohere: Cohere-parse-v5 1",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-15",
+   "shutdown": "2027-01-15",
    "affected": [
     "Cohere-parse-v5 1"
    ],
@@ -5861,7 +5964,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -7248,12 +7351,12 @@
    "affected": [
     "gemini-2.5-flash-image-preview"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },
@@ -7268,12 +7371,12 @@
    "affected": [
     "imagen-4.0-generate-001"
    ],
-   "replacement": "gemini-nano-banana-2.1",
+   "replacement": "gemini-nano-banana-3",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-08",
    "baseline": true,
    "seen_at": null
   },

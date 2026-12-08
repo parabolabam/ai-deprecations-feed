@@ -9,7 +9,7 @@
    "state": "ok"
   },
   "azure": {
-   "changed": "2026-11-26",
+   "changed": "2026-12-08",
    "count": 174,
    "error": null,
    "since": "2026-11-22",
@@ -30,8 +30,8 @@
    "state": "ok"
   },
   "gemini": {
-   "changed": "2026-12-03",
-   "count": 57,
+   "changed": "2026-12-08",
+   "count": 58,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
