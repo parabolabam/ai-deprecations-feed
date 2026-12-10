@@ -1480,12 +1480,12 @@
    "affected": [
     "gpt-realtime-1.5 2026-02-23"
    ],
-   "replacement": null,
+   "replacement": "gpt-realtime-2.1",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -1564,12 +1564,12 @@
    "affected": [
     "gpt-audio-mini 2025-10-06"
    ],
-   "replacement": null,
+   "replacement": "gpt-audio-1.5",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -2167,19 +2167,19 @@
    "id": "1d1907b6f90944e7",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-15: Azure OpenAI: tts-hd 001",
+   "title": "Model retirement 2027-01-20: Azure OpenAI: tts-hd 001",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-15",
+   "shutdown": "2027-01-20",
    "affected": [
     "tts-hd 001"
    ],
-   "replacement": null,
+   "replacement": "Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -2378,12 +2378,12 @@
    "affected": [
     "gpt-4o-mini-tts 2025-12-15"
    ],
-   "replacement": null,
+   "replacement": "Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -2501,12 +2501,12 @@
    "affected": [
     "gpt-realtime-mini 2025-12-15"
    ],
-   "replacement": null,
+   "replacement": "gpt-realtime-2.1-mini",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -2789,12 +2789,12 @@
    "affected": [
     "gpt-realtime-mini 2025-10-06"
    ],
-   "replacement": null,
+   "replacement": "gpt-realtime-2.1-mini",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -2889,12 +2889,12 @@
    "affected": [
     "gpt-4o-transcribe 2025-03-20"
    ],
-   "replacement": null,
+   "replacement": "gpt-transcribe, gpt-live-transcribe, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -3365,12 +3365,12 @@
    "affected": [
     "gpt-4o-mini-transcribe 2025-12-15"
    ],
-   "replacement": null,
+   "replacement": "gpt-transcribe, gpt-live-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -3613,12 +3613,12 @@
    "affected": [
     "gpt-audio 2025-08-28"
    ],
-   "replacement": null,
+   "replacement": "gpt-audio-1.5",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -3693,12 +3693,12 @@
    "affected": [
     "gpt-live-1 2026-09-10"
    ],
-   "replacement": null,
+   "replacement": "gpt-live-1.1",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -4219,19 +4219,19 @@
    "id": "6a878c89a812aace",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-15: Azure OpenAI: tts 001",
+   "title": "Model retirement 2027-01-20: Azure OpenAI: tts 001",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-15",
+   "shutdown": "2027-01-20",
    "affected": [
     "tts 001"
    ],
-   "replacement": null,
+   "replacement": "Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^",
    "status": "Preview",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -4321,19 +4321,19 @@
    "id": "6dfd304f2f4438a7",
    "source": "gemini",
    "kind": "parsed",
-   "title": "Model shutdown 2026-12-03: gemini-omni-1.1-flash",
+   "title": "Model shutdown 2026-12-10: gemini-omni-1.1-flash",
    "url": "https://aistudio.google.com/docs/deprecations",
    "announced": null,
-   "shutdown": "2026-12-03",
+   "shutdown": "2026-12-10",
    "affected": [
     "gemini-omni-1.1-flash"
    ],
-   "replacement": "gemini-omni-1.2-flash (Effective December 3, 2026, the endpoint is automatically routing API requests to gemini-omni-1.2-flash)",
+   "replacement": "gemini-omni-1.2-flash (gemini-omni-1.1-flash is no longer available in Google AI Studio. Effective December 10, 2026, API requests to gemini-omni-1.1-flash route to gemini-omni-1.2-flash.)",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -5049,12 +5049,12 @@
    "affected": [
     "gpt-4o-mini-tts 2025-03-20"
    ],
-   "replacement": null,
+   "replacement": "Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^",
    "status": "Preview",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -5530,19 +5530,19 @@
    "id": "a5a38bcca5e71387",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2026-12-15: Azure OpenAI: whisper 001",
+   "title": "Model retirement 2027-02-26: Azure OpenAI: whisper 001",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2026-12-15",
+   "shutdown": "2027-02-26",
    "affected": [
     "whisper 001"
    ],
-   "replacement": null,
+   "replacement": "Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ Translation: gpt-realtime-translate or Azure LLM Speech^5^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -6001,12 +6001,12 @@
    "affected": [
     "gpt-4o-mini-transcribe 2025-03-20"
    ],
-   "replacement": null,
+   "replacement": "gpt-live-transcribe, gpt-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -6694,12 +6694,12 @@
    "affected": [
     "gpt-audio-mini 2025-12-15"
    ],
-   "replacement": null,
+   "replacement": "gpt-audio-1.5",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -7045,12 +7045,12 @@
    "affected": [
     "gpt-realtime 2025-08-28"
    ],
-   "replacement": null,
+   "replacement": "gpt-realtime-2.1",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -7331,12 +7331,12 @@
    "affected": [
     "gpt-4o-transcribe-diarize 2025-10-15"
    ],
-   "replacement": null,
+   "replacement": "Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ (with diarization enabled)",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": true,
    "seen_at": null
   },
@@ -7474,11 +7474,11 @@
    "replacement": "The same models with EU data residency and Standard processing (service_tier: default), or the GPT-6.2 model family.",
    "status": "Deprecated",
    "links": [
-    "GPT-6.2 model family: https://developers.openai.com/api/docs/guides/latest-model"
+    "GPT-6.2 model family: https://developers.openai.com/api/docs/guides/latest-model.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -7863,11 +7863,11 @@
    "replacement": "/v1/realtime/translations",
    "status": "Deprecated",
    "links": [
-    "/v1/realtime/translations: https://developers.openai.com/api/docs/guides/realtime-translation"
+    "/v1/realtime/translations: https://developers.openai.com/api/docs/guides/realtime-translation.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -8338,12 +8338,12 @@
    "replacement": "Promptfoo. Fine-tuning",
    "status": null,
    "links": [
-    "Promptfoo: https://developers.openai.com/api/docs/guides/evals",
+    "Promptfoo: https://developers.openai.com/api/docs/guides/evals.md",
     "Fine-tuning: https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
    ],
    "text": null,
    "first_seen": "2026-12-01",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": "2026-12-01T06:40:31Z"
   },
@@ -8361,11 +8361,11 @@
    "replacement": "Agents SDK or ChatGPT Workspace Agents",
    "status": null,
    "links": [
-    "Agents SDK or ChatGPT Workspace Agents: https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder"
+    "Agents SDK or ChatGPT Workspace Agents: https://developers.openai.com/api/docs/guides/agent-builder/migrate-from-agent-builder.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -8383,11 +8383,11 @@
    "replacement": "Move prompts into code",
    "status": null,
    "links": [
-    "Move prompts into code: https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object"
+    "Move prompts into code: https://developers.openai.com/api/docs/guides/prompting/migrate-from-prompt-object.md"
    ],
    "text": null,
    "first_seen": "2026-12-01",
-   "updated": null,
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": "2026-12-01T06:40:31Z"
   },
@@ -8536,6 +8536,28 @@
    "updated": null,
    "baseline": false,
    "seen_at": null
+  },
+  {
+   "id": "35da4e58292defb5",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Feature/endpoint shutdown 2026-12-15: Self-serve fine-tuning API and dashboard",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-05-07",
+   "shutdown": "2026-12-15",
+   "affected": [
+    "Self-serve fine-tuning API and dashboard"
+   ],
+   "replacement": "See the fine-tuning timeline.",
+   "status": "Restricted access",
+   "links": [
+    "fine-tuning timeline: https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
+   ],
+   "text": null,
+   "first_seen": "2026-12-10",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-10T22:38:44Z"
   },
   {
    "id": "b86c69ca0fae9924",
@@ -9448,11 +9470,11 @@
    "replacement": "Image generation guide",
    "status": null,
    "links": [
-    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation"
+    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -9470,11 +9492,11 @@
    "replacement": "Image generation guide",
    "status": null,
    "links": [
-    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation"
+    "Image generation guide: https://developers.openai.com/api/docs/guides/image-generation.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-01",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -9634,11 +9656,11 @@
    "replacement": "Realtime API migration guide",
    "status": null,
    "links": [
-    "Realtime API migration guide: https://developers.openai.com/api/docs/guides/realtime#beta-to-ga-migration"
+    "Realtime API migration guide: https://developers.openai.com/api/docs/guides/realtime.md#beta-to-ga-migration"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -9816,11 +9838,11 @@
    "replacement": "Responses API and Conversations API (migration guide)",
    "status": null,
    "links": [
-    "migration guide: https://developers.openai.com/api/docs/assistants/migration"
+    "migration guide: https://developers.openai.com/api/docs/assistants/migration.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },
@@ -10460,11 +10482,11 @@
    "replacement": "OpenAI-Beta: assistants=v2 (migration guide)",
    "status": null,
    "links": [
-    "migration guide: https://developers.openai.com/api/docs/assistants/migration"
+    "migration guide: https://developers.openai.com/api/docs/assistants/migration.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-11-22",
+   "updated": "2026-12-10",
    "baseline": false,
    "seen_at": null
   },

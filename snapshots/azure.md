@@ -14,12 +14,12 @@ This section lists the retirement lifecycle for Foundry Models sold by Azure.
 | gpt-4o | 2024-08-06 | Deprecated | 2027-04-14^3^ | gpt-5.1 |
 | gpt-4o | 2024-11-20 | Legacy | 2027-04-14^3^ | gpt-5.1 |
 | gpt-4o-mini | 2024-07-18 | Deprecated | 2027-04-14^3^ | — |
-| gpt-4o-mini-transcribe | 2025-03-20 | GA | 2027-01-20 | — |
-| gpt-4o-mini-transcribe | 2025-12-15 | GA | 2027-06-15 | — |
-| gpt-4o-mini-tts | 2025-03-20 | Preview | 2027-01-20 | — |
-| gpt-4o-mini-tts | 2025-12-15 | GA | 2027-06-15 | — |
-| gpt-4o-transcribe | 2025-03-20 | GA | 2027-02-26 | — |
-| gpt-4o-transcribe-diarize | 2025-10-15 | GA | 2027-04-15 | — |
+| gpt-4o-mini-transcribe | 2025-03-20 | GA | 2027-01-20 | gpt-live-transcribe, gpt-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ |
+| gpt-4o-mini-transcribe | 2025-12-15 | GA | 2027-06-15 | gpt-transcribe, gpt-live-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ |
+| gpt-4o-mini-tts | 2025-03-20 | Preview | 2027-01-20 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |
+| gpt-4o-mini-tts | 2025-12-15 | GA | 2027-06-15 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |
+| gpt-4o-transcribe | 2025-03-20 | GA | 2027-02-26 | gpt-transcribe, gpt-live-transcribe, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ |
+| gpt-4o-transcribe-diarize | 2025-10-15 | GA | 2027-04-15 | Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ (with diarization enabled) |
 | gpt-5 | 2025-08-07 | GA | 2027-02-09 | — |
 | gpt-5-codex | 2025-09-15 | GA | 2027-03-17 | — |
 | gpt-5-mini | 2025-08-07 | GA | 2027-07-13 | — |
@@ -45,10 +45,10 @@ This section lists the retirement lifecycle for Foundry Models sold by Azure.
 | gpt-6-sol | 2026-09-22 | GA | 2028-03-11 | — |
 | gpt-6.1-sol | 2026-09-29 | GA | 2028-03-11 | — |
 | gpt-6.1-terra | 2026-10-26 | GA | 2027-10-26 | — |
-| gpt-audio | 2025-08-28 | GA | 2027-03-02 | — |
+| gpt-audio | 2025-08-28 | GA | 2027-03-02 | gpt-audio-1.5 |
 | gpt-audio-1.5 | 2026-02-23 | GA | 2027-08-24 | — |
-| gpt-audio-mini | 2025-10-06 | GA | 2027-04-06 | — |
-| gpt-audio-mini | 2025-12-15 | GA | 2027-06-15 | — |
+| gpt-audio-mini | 2025-10-06 | GA | 2027-04-06 | gpt-audio-1.5 |
+| gpt-audio-mini | 2025-12-15 | GA | 2027-06-15 | gpt-audio-1.5 |
 | gpt-chat-latest | 2026-05-05 | Preview | 2026-11-17 | — |
 | gpt-chat-latest | 2026-05-28 | Preview | 2026-12-08 | — |
 | gpt-chat-latest | 2026-06-24 | Preview | 2026-11-17 | — |
@@ -60,15 +60,15 @@ This section lists the retirement lifecycle for Foundry Models sold by Azure.
 | gpt-image-2 | 2026-04-21 | GA | 2027-10-21 | — |
 | gpt-image-2.5-flare | 2026-09-09 | GA | 2027-09-09 | — |
 | gpt-image-2.5-sunburst | 2026-09-09 | GA | 2027-09-09 | — |
-| gpt-live-1 | 2026-09-10 | GA | 2027-09-10 | — |
+| gpt-live-1 | 2026-09-10 | GA | 2027-09-10 | gpt-live-1.1 |
 | gpt-live-transcribe | 2026-07-28 | GA | 2028-02-01 | — |
-| gpt-realtime | 2025-08-28 | GA | 2027-03-02 | — |
-| gpt-realtime-1.5 | 2026-02-23 | GA | 2027-08-24 | — |
+| gpt-realtime | 2025-08-28 | GA | 2027-03-02 | gpt-realtime-2.1 |
+| gpt-realtime-1.5 | 2026-02-23 | GA | 2027-08-24 | gpt-realtime-2.1 |
 | gpt-realtime-2 | 2026-05-06 | Preview | 2027-01-20 | gpt-realtime-2.1 |
 | gpt-realtime-2.1 | 2026-07-07 | GA | 2027-07-31 | — |
 | gpt-realtime-2.1-mini | 2026-07-07 | GA | 2027-07-31 | — |
-| gpt-realtime-mini | 2025-10-06 | GA | 2027-04-06 | — |
-| gpt-realtime-mini | 2025-12-15 | GA | 2027-06-15 | — |
+| gpt-realtime-mini | 2025-10-06 | GA | 2027-04-06 | gpt-realtime-2.1-mini |
+| gpt-realtime-mini | 2025-12-15 | GA | 2027-06-15 | gpt-realtime-2.1-mini |
 | gpt-realtime-translate | 2026-05-06 | GA | 2027-11-09 | — |
 | gpt-realtime-whisper | 2026-05-06 | GA | 2027-11-09 | — |
 | gpt-transcribe | 2026-07-28 | GA | 2028-02-01 | — |
@@ -83,9 +83,9 @@ This section lists the retirement lifecycle for Foundry Models sold by Azure.
 | text-embedding-3-small | 1 | GA | 2028-02-09 | — |
 | text-embedding-ada-002 | 1 | GA | 2028-02-09 | — |
 | text-embedding-ada-002 | 2 | GA | 2028-02-09 | — |
-| tts | 001 | Preview | 2026-12-15 | — |
-| tts-hd | 001 | GA | 2026-12-15 | — |
-| whisper | 001 | GA | 2026-12-15 | — |
+| tts | 001 | Preview | 2027-01-20 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |
+| tts-hd | 001 | GA | 2027-01-20 | Azure Text to speech^6^, Azure Speech DragonHD^7^, Azure Speech DragonHDOmni^7^, MAI-Voice-2.1^8^, MAI-Voice-2.1-Flash^8^ |
+| whisper | 001 | GA | 2027-02-26 | Transcription: gpt-transcribe, gpt-live-transcribe, Azure Transcribe^5^, Azure LLM Speech^5^, MAI-Transcribe-2.5^5^ Translation: gpt-realtime-translate or Azure LLM Speech^5^ |
 ^2^ All active customer-facing base-model inference offers for gpt-4o version 2024-05-13 in Azure public cloud retire on January 14, 2027, in all applicable regions. These offers include Global Standard, Data Zone Standard, Regional Provisioned, Global Provisioned, Data Zone Provisioned, and Global Batch. Regional Standard deployments retired on March 31, 2026; that date is unchanged.
 Global Standard and Data Zone Standard deployments of gpt-4o version 2024-05-13 automatically upgrade to gpt-5.1 version 2025-11-13 at retirement. Provisioned deployments aren't automatically upgraded; create replacement deployments and move your traffic before retirement.
 ^3^ April 14, 2027 applies to all active customer-facing base-model inference offers in all applicable regions in Azure public cloud for gpt-4o versions 2024-08-06 and 2024-11-20, gpt-4o-mini version 2024-07-18, and gpt-4.1-mini version 2025-04-14. Already-retired Regional Standard deployments remain retired. For fine-tuning training and deployment retirement dates, see the separate schedules below.
@@ -95,6 +95,10 @@ Global Standard and Data Zone Standard deployments of gpt-4o version 2024-05-13 
 - **Regional Standard**: gpt-5.1 (2025-11-13), where available.
 - **Global Provisioned and Regional Provisioned**: Check availability for your region.
 For current availability, see [Standard](../../foundry-models/concepts/models-sold-directly-by-azure-region-availability?pivots=standard), [Provisioned](../../foundry-models/concepts/models-sold-directly-by-azure-region-availability?pivots=provisioned), and [Batch](../../foundry-models/concepts/models-sold-directly-by-azure-region-availability?pivots=batch) region availability.
+^5^ See [Azure Speech to text](../../../ai-services/speech-service/speech-to-text).
+^6^ See [Azure Text to speech](../../../ai-services/speech-service/text-to-speech).
+^7^ See [High-definition voices in Azure Speech](../../../ai-services/speech-service/high-definition-voices).
+^8^ See [MAI-Voice in Azure Speech](../../../ai-services/speech-service/mai-voices).
 #### Fine-tuned models
 Fine-tuned models retire in two phases: *training* and *deployment*.
 Unless explicitly stated, training retires no earlier than the base model retirement date.
