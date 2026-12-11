@@ -1,6 +1,326 @@
 {
  "records": [
   {
+   "id": "1c95731144bc8e26",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Style Guide (stability.stable-image-style-guide-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-style-guide-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "266a4c36ce4618f8",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Search and Recolor (stability.stable-image-search-recolor-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-search-recolor-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "3fffd4903f678a14",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Control Structure (stability.stable-image-control-structure-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-control-structure-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "4e63626d9a538083",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Core 1.0 (stability.stable-image-core-v1:1)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-core-v1:1"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "58e57e5fcb2286bd",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Style Transfer (stability.stable-style-transfer-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-style-transfer-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "6608d97f68ddece2",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Control Sketch (stability.stable-image-control-sketch-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-control-sketch-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "77e913bed5baea47",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Conservative Upscale (stability.stable-conservative-upscale-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-conservative-upscale-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "7d2b26bcce6f3b19",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Outpaint (stability.stable-outpaint-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-outpaint-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "8bcec2ee840dbecc",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Creative Upscale (stability.stable-creative-upscale-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-creative-upscale-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "a51118067f48d157",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Ultra 1.0 (stability.stable-image-ultra-v1:1)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-ultra-v1:1"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "af3db978235ffe1c",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Inpaint (stability.stable-image-inpaint-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-inpaint-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "b0307bb894cff302",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Diffusion 3.5 Large (stability.sd3-5-large-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.sd3-5-large-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "bfea22ed4166db48",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Erase Object (stability.stable-image-erase-object-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-erase-object-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "c6dba9d809aca75d",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Fast Upscale (stability.stable-fast-upscale-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-fast-upscale-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "f3b9d6f31c1b487c",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Search and Replace (stability.stable-image-search-replace-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-search-replace-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
+   "id": "fb20ed87cddaa02e",
+   "source": "bedrock",
+   "kind": "parsed",
+   "title": "Model EOL 2027-05-09: Stable Image Remove Background (stability.stable-image-remove-background-v1:0)",
+   "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
+   "announced": null,
+   "shutdown": "2027-05-09",
+   "affected": [
+    "stability.stable-image-remove-background-v1:0"
+   ],
+   "replacement": null,
+   "status": "Legacy",
+   "links": [],
+   "text": "us-east-1, us-east-2, us-west-2: Legacy 2026-11-09, EOL 2027-05-09, extended access To be announced",
+   "first_seen": "2026-12-11",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-11T23:27:05Z"
+  },
+  {
    "id": "18b6d022b6e8bda0",
    "source": "gemini",
    "kind": "parsed",
@@ -7474,11 +7794,11 @@
    "replacement": "The same models with EU data residency and Standard processing (service_tier: default), or the GPT-6.2 model family.",
    "status": "Deprecated",
    "links": [
-    "GPT-6.2 model family: https://developers.openai.com/api/docs/guides/latest-model.md"
+    "GPT-6.2 model family: https://developers.openai.com/api/docs/guides/latest-model/gpt-6.2-astra.md"
    ],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-10",
+   "updated": "2026-12-11",
    "baseline": false,
    "seen_at": null
   },

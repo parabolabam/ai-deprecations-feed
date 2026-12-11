@@ -16,8 +16,8 @@
    "state": "ok"
   },
   "bedrock": {
-   "changed": "2026-11-24",
-   "count": 54,
+   "changed": "2026-12-11",
+   "count": 70,
    "error": null,
    "since": "2026-11-23",
    "state": "ok"
@@ -44,7 +44,7 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-12-10",
+   "changed": "2026-12-11",
    "count": 158,
    "error": null,
    "since": "2026-11-22",

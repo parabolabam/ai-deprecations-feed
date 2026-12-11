@@ -247,6 +247,118 @@ The following models are in the Legacy state with an announced EOL date. Migrate
 - **Legacy date:** September 30, 2026
 - **EOL date:** March 30, 2027
 - **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Diffusion 3.5 Large
+- **Model ID:** stability.sd3-5-large-v1:0
+- **Regions:** us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Conservative Upscale
+- **Model ID:** stability.stable-conservative-upscale-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Control Sketch
+- **Model ID:** stability.stable-image-control-sketch-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Control Structure
+- **Model ID:** stability.stable-image-control-structure-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Core 1.0
+- **Model ID:** stability.stable-image-core-v1:1
+- **Regions:** us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Creative Upscale
+- **Model ID:** stability.stable-creative-upscale-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Erase Object
+- **Model ID:** stability.stable-image-erase-object-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Fast Upscale
+- **Model ID:** stability.stable-fast-upscale-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Inpaint
+- **Model ID:** stability.stable-image-inpaint-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Outpaint
+- **Model ID:** stability.stable-outpaint-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Remove Background
+- **Model ID:** stability.stable-image-remove-background-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Search and Recolor
+- **Model ID:** stability.stable-image-search-recolor-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Search and Replace
+- **Model ID:** stability.stable-image-search-replace-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Style Guide
+- **Model ID:** stability.stable-image-style-guide-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Style Transfer
+- **Model ID:** stability.stable-style-transfer-v1:0
+- **Regions:** us-east-1, us-east-2, us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
+- **Stability AI**
+- **Model name:** Stable Image Ultra 1.0
+- **Model ID:** stability.stable-image-ultra-v1:1
+- **Regions:** us-west-2
+- **Legacy date:** November 9, 2026
+- **EOL date:** May 9, 2027
+- **Public extended access start date:** To be announced
 - **TwelveLabs**
 - **Model name:** Marengo Embed v2.7
 - **Model ID:** twelvelabs.marengo-embed-2-7-v1:0
