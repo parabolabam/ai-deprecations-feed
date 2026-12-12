@@ -7844,6 +7844,27 @@
    "seen_at": null
   },
   {
+   "id": "1e006d8383983e2f",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-01-14: gpt-4.1, gpt-4.1-2025-04-14",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-10-14",
+   "shutdown": "2027-01-14",
+   "affected": [
+    "gpt-4.1",
+    "gpt-4.1-2025-04-14"
+   ],
+   "replacement": "gpt-6-luna",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-12",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-12T22:08:25Z"
+  },
+  {
    "id": "299f89875d32370a",
    "source": "openai",
    "kind": "parsed",
@@ -7865,6 +7886,48 @@
    "seen_at": null
   },
   {
+   "id": "7f8f9ebc3b403a34",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-01-14: gpt-4o-mini, gpt-4o-mini-2024-07-18",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-10-14",
+   "shutdown": "2027-01-14",
+   "affected": [
+    "gpt-4o-mini",
+    "gpt-4o-mini-2024-07-18"
+   ],
+   "replacement": "gpt-6-luna",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-12",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-12T22:08:25Z"
+  },
+  {
+   "id": "98a45e90b4f5ee8f",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-01-14: gpt-4.1-mini, gpt-4.1-mini-2025-04-14",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-10-14",
+   "shutdown": "2027-01-14",
+   "affected": [
+    "gpt-4.1-mini",
+    "gpt-4.1-mini-2025-04-14"
+   ],
+   "replacement": "gpt-6-luna",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-12",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-12T22:08:25Z"
+  },
+  {
    "id": "c077e5abb328a6d6",
    "source": "openai",
    "kind": "parsed",
@@ -7883,6 +7946,28 @@
    "updated": null,
    "baseline": false,
    "seen_at": null
+  },
+  {
+   "id": "c2376383d52f06fc",
+   "source": "openai",
+   "kind": "parsed",
+   "title": "Model shutdown 2027-01-14: gpt-4o, gpt-4o-2024-08-06, gpt-4o-2024-11-20",
+   "url": "https://developers.openai.com/api/docs/deprecations",
+   "announced": "2026-10-14",
+   "shutdown": "2027-01-14",
+   "affected": [
+    "gpt-4o",
+    "gpt-4o-2024-08-06",
+    "gpt-4o-2024-11-20"
+   ],
+   "replacement": "gpt-6-luna",
+   "status": "Deprecated",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-12",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-12T22:08:25Z"
   },
   {
    "id": "c2d021648b0b4c7b",
