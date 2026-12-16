@@ -11,13 +11,7 @@ For deprecation notice periods and help migrating to a replacement model, see th
 See [feature and endpoint deprecations](#feature-and-endpoint-deprecations) for other upcoming API shutdowns.
 ## Upcoming deprecations
 | Shutdown date | Affected model | Status | Recommended replacement | Notice date |
-| ---------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ---------------------------------------------------------- | ------------ |
-| **Dec 11, 2026** | <a id="2026-06-11-gpt-5-and-o3-model-deprecations"></a>`gpt-5`, `gpt-5-2025-08-07` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 |
-| **Dec 11, 2026** | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | Deprecated | `gpt-6.1-terra` | Jun 11, 2026 |
-| **Dec 11, 2026** | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | Deprecated | `gpt-6-luna` | Jun 11, 2026 |
-| **Dec 11, 2026** | `gpt-5-pro`, `gpt-5-pro-2025-10-06` | Deprecated | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
-| **Dec 11, 2026** | `o3`, `o3-2025-04-16` | Deprecated | `gpt-6.2-sol` | Jun 11, 2026 |
-| **Dec 11, 2026** | `o3-pro`, `o3-pro-2025-06-10` | Deprecated | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
+| ---------------- | --------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ | ------------------------------------------------- | ------------ |
 | **Jan 6, 2027** | <a id="2026-10-01-text-to-speech-models"></a>`tts-1` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
 | **Jan 6, 2027** | `tts-1-hd` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
 | **Jan 6, 2027** | `gpt-4o-mini-tts`, `gpt-4o-mini-tts-2025-03-20`, `gpt-4o-mini-tts-2025-12-15` | Deprecated | `gpt-realtime-2.1-mini` | Oct 1, 2026 |
@@ -87,6 +81,7 @@ The following endpoints under `/v1/fine_tuning` will shut down on December 15.
 | `/checkpoints/{fine_tuned_model_checkpoint}/permissions` and its subpaths | Organization owners can no longer list, grant, or revoke checkpoint access across projects through the API. Existing permissions remain in place. |
 | `/alpha/graders/run` and `/alpha/graders/validate` | You can no longer run or validate standalone fine-tuning graders. |
 | `/model_limits` | You can no longer retrieve training limits through the API. |
+To revoke a project’s access to a checkpoint after the shutdown, an organization owner can [contact Support](https://help.openai.com/en/articles/6614161-how-can-i-contact-support) with the organization ID, checkpoint model ID, owning project ID, and ID of the project losing access.
 Use [`GET /v1/models`](https://developers.openai.com/api/reference/resources/models/methods/list) to find fine-tuned models your project can access. You can continue to use each model ID for inference through the Chat Completions and Responses APIs until its base model shuts down.
 | Date | Update |
 | ------------ | ---------------------------------------------------------------------------------------------------------------------- |
@@ -97,6 +92,12 @@ Use [`GET /v1/models`](https://developers.openai.com/api/reference/resources/mod
 ## Past deprecations
 | Shutdown date | Affected model or feature | Listed replacement | Notice date |
 | -------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | ------------ |
+| **Dec 11, 2026** | <a id="2026-06-11-gpt-5-and-o3-model-deprecations"></a>`gpt-5`, `gpt-5-2025-08-07` | `gpt-6.2-sol` | Jun 11, 2026 |
+| **Dec 11, 2026** | `gpt-5-mini`, `gpt-5-mini-2025-08-07` | `gpt-6.1-terra` | Jun 11, 2026 |
+| **Dec 11, 2026** | `gpt-5-nano`, `gpt-5-nano-2025-08-07` | `gpt-6-luna` | Jun 11, 2026 |
+| **Dec 11, 2026** | `gpt-5-pro`, `gpt-5-pro-2025-10-06` | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
+| **Dec 11, 2026** | `o3`, `o3-2025-04-16` | `gpt-6.2-sol` | Jun 11, 2026 |
+| **Dec 11, 2026** | `o3-pro`, `o3-pro-2025-06-10` | `gpt-6.2-sol` (`reasoning.mode: pro`) in the Responses API | Jun 11, 2026 |
 | **Dec 1, 2026** | <a id="2026-06-02-gpt-image-model-deprecations"></a>`gpt-image-1-mini` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Jun 2, 2026 |
 | **Dec 1, 2026** | `gpt-image-1.5`, `gpt-image-1.5-2025-12-16` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Jun 2, 2026 |
 | **Dec 1, 2026** | `chatgpt-image-latest` | `gpt-image-2.6-sunburst` or `gpt-image-2.6-flare` | Jun 2, 2026 |

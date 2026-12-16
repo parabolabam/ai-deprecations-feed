@@ -30,11 +30,11 @@
    "state": "ok"
   },
   "gemini": {
-   "changed": "2026-12-10",
+   "changed": "2026-12-16",
    "count": 58,
-   "error": null,
-   "since": "2026-11-22",
-   "state": "ok"
+   "error": "no records",
+   "since": "2026-12-16",
+   "state": "parser_broken"
   },
   "groq": {
    "changed": "2026-11-22",
@@ -44,7 +44,7 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-12-15",
+   "changed": "2026-12-16",
    "count": 158,
    "error": null,
    "since": "2026-11-22",
@@ -65,7 +65,7 @@
    "state": "diff"
   },
   "xai": {
-   "changed": "2026-12-10",
+   "changed": "2026-12-16",
    "count": 0,
    "error": null,
    "since": "2026-11-22",

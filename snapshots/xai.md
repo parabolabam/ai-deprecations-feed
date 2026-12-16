@@ -1,5 +1,8 @@
 #### Release notes
 # Release notes
+## December
+### Ramp limits
+Sudden sharp increases in usage on a model can return a `429` with code `slow_down`. See [Rate limits](/developers/rate-limits#ramp-limits).
 ## November
 ### grok-build-0.1 end of life
 `grok-build-0.1` reached end of life on November 19, 2026 and is no longer served on the API.
@@ -18,7 +21,7 @@ You can now set content guidelines on text API requests. Add a `guidelines` arra
 ### safety\_identifier request field
 You can now send `safety_identifier`, an opaque end-user identifier assigned by your application, on Chat Completions, the Responses API, deferred chat completions, the Batch API, and the gRPC `GetCompletionsRequest`. It lets SpaceXSI attribute a policy violation to one of your end users rather than to your API key. The legacy `user` field is still accepted. See the [Security FAQ](/developers/faq/security#how-do-i-identify-which-of-my-end-users-caused-a-policy-violation).
 ### Grok 4.7
-Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 overview](/developers/grok-4-7) and the [announcement](https://x.ai/news/grok-4-7).
+Grok 4.7, SpaceXSI's frontier model for coding, agentic tasks, and knowledge work, is now available on the xAI API as `grok-4.7`. It has a 500k context window, text and image inputs with text-only output, and no text output limit. Pricing is $2 / $0.50 / $6 per 1M tokens (input / cached input / output) below 200k prompt tokens, and $4 / $1 / $12 above. Reasoning effort supports low, medium, high (default), and xhigh. On the Responses API, `grok-4.7` always returns `reasoning.encrypted_content`, even when `include` does not list it. It is also served on the [US regional endpoint](/developers/advanced-api-usage/regions). Grok 4.7 Fast is the same model and costs 2x the standard token rates, or 1.5x for long-context requests. It's available only in Grok Build, not on the public xAI API, and is billed through your plan there. See the [Grok 4.7 overview](/developers/grok-4-7) and the [announcement](https://spacexsi.com/news/grok-4-7).
 ### Grok Voice Transcribe 2.0
 `grok-voice-transcribe-2.0` is now available. Use `grok-voice-transcribe-1.0` or `grok-voice-transcribe-2.0`; the default is `grok-voice-transcribe-2.0`. See the [Speech to Text docs](/developers/model-capabilities/audio/speech-to-text).
 ### grok-imagine-image-quality retirement on November 2
