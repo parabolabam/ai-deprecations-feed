@@ -19,6 +19,24 @@
    "seen_at": "2026-12-16T02:17:58Z"
   },
   {
+   "id": "80c450f33c547762",
+   "source": "gemini",
+   "kind": "raw",
+   "title": "Google AI (Gemini): page changed",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": null,
+   "affected": [],
+   "replacement": null,
+   "status": null,
+   "links": [],
+   "text": "> `gemini-4-argon` is deprecated and is no longer available to select in Google AI\n> Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from\n> existing projects automatically route to\n> [`gemini-4-carbon`](/docs/models/gemini-4-carbon) at\n> [Gemini 4 Carbon rates](/docs/pricing#gemini-4-carbon). New projects cannot\n> call `gemini-4-argon`. Update your model string to `gemini-4-carbon`, or\n> use [`gemini-4-neon`](/docs/models/gemini-4-neon) for faster responses. Review\n> the\n> [Gemini 4 Neon migration guide](/docs/whats-new-gemini-4-neon#migrate-from-gemini-4).\n</tbody>\n</table>\n### Deprecated models {#gemini-4-deprecated-models}\n<table>\n<thead>\n<th>\nModel\n</th>\n<th>\nRelease date\n</th>\n<th>\nShutdown date\n</th>\n<th>\nRecommended replacement\n</th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<th>\n</th>\n<th>\n</th>\n<th>\n</th>\n<th>\n`gemini-4-carbon` (`gemini-4-argon` is deprecated and is no longer available in Google AI Studio. Effective December 15, 2026, API requests to `gemini-4-argon` from existing projects automatically route to `gemini-4-carbon`. New projects cannot call `gemini-4-argon`. Use `gemini-4-neon` for faster responses.)\n</th>",
+   "first_seen": "2026-12-16",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-16T17:12:48Z"
+  },
+  {
    "id": "c98c31ee299be151",
    "source": "gemini",
    "kind": "health",
