@@ -9,8 +9,8 @@
    "state": "ok"
   },
   "azure": {
-   "changed": "2026-12-10",
-   "count": 174,
+   "changed": "2026-12-17",
+   "count": 173,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
@@ -23,14 +23,14 @@
    "state": "ok"
   },
   "cohere": {
-   "changed": "2026-11-22",
-   "count": 5,
+   "changed": "2026-12-17",
+   "count": 6,
    "error": null,
    "since": "2026-11-23",
    "state": "ok"
   },
   "gemini": {
-   "changed": "2026-12-16",
+   "changed": "2026-12-17",
    "count": 58,
    "error": "no records",
    "since": "2026-12-16",
@@ -44,7 +44,7 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-12-16",
+   "changed": "2026-12-17",
    "count": 158,
    "error": null,
    "since": "2026-11-22",

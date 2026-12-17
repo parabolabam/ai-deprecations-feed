@@ -1,6 +1,46 @@
 {
  "records": [
   {
+   "id": "2766fc8e7b32d824",
+   "source": "cohere",
+   "kind": "parsed",
+   "title": "Deprecation 2026-12-16: Parse 5.0",
+   "url": "https://docs.cohere.com/docs/deprecations",
+   "announced": null,
+   "shutdown": "2026-12-16",
+   "affected": [
+    "model",
+    "parse-v5.1",
+    "parse-v5.0"
+   ],
+   "replacement": null,
+   "status": null,
+   "links": [],
+   "text": "On December 16, 2026, we announced the release of [Parse 5.1](/changelog/parse-v5-1), a drop-in upgrade to\nParse 5.0 with the same inputs and outputs. To upgrade, change the `model` parameter to `parse-v5.1`.\n| Deprecation Date | Deprecated Model | Deprecated Model Price | Recommended Replacement |\n| ----------------- | ---------------- | ---------------------- | ----------------------- |\n| February 15, 2027 | `parse-v5.0` | \\$1.50 / 1K pages | `parse-v5.1` |\nThe transition depends on how you use Parse:\n* **Cohere API**: Requests to `parse-v5.0` return a deprecation notice starting December 16, 2026, until Parse\n5.0 is deprecated on February 15, 2027.\n* **Microsoft Foundry**: Parse 5.0 is deprecated on February 15, 2027, the same date as the Cohere API.\nExisting serverless deployments keep working until then.\n* **Amazon SageMaker**: The Parse 5.0 listing is no longer available to new subscribers. Existing deployments\nare supported for 90 days.\n* **Model Vault**: New deployments use Parse 5.1. Parse 5.0 containers are no longer available.\n* **Private deployments**: Parse 5.0 containers no longer receive security (CVE) or container fixes after\nDecember 16, 2026. Move to the Parse 5.1 container to continue receiving fixes.",
+   "first_seen": "2026-12-17",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-17T12:59:44Z"
+  },
+  {
+   "id": "84e9138899cae522",
+   "source": "gemini",
+   "kind": "raw",
+   "title": "Google AI (Gemini): page changed",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": null,
+   "affected": [],
+   "replacement": null,
+   "status": null,
+   "links": [],
+   "text": "`gemini-live-1`\n`gemini-live-1`\n`gemini-live-1`\nDecember 16, 2026\n</tr>\n<tr>\n<td>\n`gemini-live-duplex-1` (`v1beta`)\n</td>\n<td>\nDecember 16, 2026\n</td>\n<td>\nNo shutdown date announced\n</td>\n<td></td>\n</tr>\n<tr>\n<td>\n`gemini-transcribe-live-1`\n</td>\n<td>\nDecember 10, 2026\n</td>\n<td>\nNo shutdown date announced\n</td>\n<td></td>\n`gemini-live-1`\n`gemini-live-1`\n### Preview and experimental models {#live-api-preview-models}\n`gemini-live-1`\n`gemini-live-1`",
+   "first_seen": "2026-12-17",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-17T12:59:44Z"
+  },
+  {
    "id": "2d3bb5a950e8a211",
    "source": "gemini",
    "kind": "raw",
@@ -9048,21 +9088,21 @@
    "id": "35da4e58292defb5",
    "source": "openai",
    "kind": "parsed",
-   "title": "Feature/endpoint shutdown 2026-12-15: Self-serve fine-tuning API and dashboard",
+   "title": "Shutdown 2026-12-15: Self-serve fine-tuning API and dashboard",
    "url": "https://developers.openai.com/api/docs/deprecations",
    "announced": "2026-05-07",
    "shutdown": "2026-12-15",
    "affected": [
     "Self-serve fine-tuning API and dashboard"
    ],
-   "replacement": "See the fine-tuning timeline.",
-   "status": "Restricted access",
+   "replacement": "Use existing models and manage checkpoint access",
+   "status": null,
    "links": [
-    "fine-tuning timeline: https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
+    "Use existing models and manage checkpoint access: https://developers.openai.com/api/docs/deprecations#update-to-openais-self-serve-fine-tuning"
    ],
    "text": null,
    "first_seen": "2026-12-10",
-   "updated": null,
+   "updated": "2026-12-17",
    "baseline": false,
    "seen_at": "2026-12-10T22:38:44Z"
   },
