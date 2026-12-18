@@ -9,8 +9,8 @@
    "state": "ok"
   },
   "azure": {
-   "changed": "2026-12-17",
-   "count": 173,
+   "changed": "2026-12-18",
+   "count": 170,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
@@ -30,7 +30,7 @@
    "state": "ok"
   },
   "gemini": {
-   "changed": "2026-12-17",
+   "changed": "2026-12-18",
    "count": 58,
    "error": "no records",
    "since": "2026-12-16",
@@ -65,7 +65,7 @@
    "state": "diff"
   },
   "xai": {
-   "changed": "2026-12-16",
+   "changed": "2026-12-18",
    "count": 0,
    "error": null,
    "since": "2026-11-22",

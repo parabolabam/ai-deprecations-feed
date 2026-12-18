@@ -148,7 +148,7 @@ The image generation model is available on API. Visit
 Team admins can now view audit logs on [console.x.ai](https://console.x.ai?utm_source=docs\&utm_medium=referral\&utm_campaign=developers-release-notes\&utm_content=console-home).
 ## January 2025
 ### Docs dark mode
-Released dark mode support on docs.x.ai
+Released dark mode support on docs.grok.com
 ### Status page
 Check service statuses across all SpaceXSI products at
 [status.x.ai](https://status.x.ai/).

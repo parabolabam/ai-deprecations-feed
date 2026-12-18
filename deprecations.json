@@ -1,6 +1,24 @@
 {
  "records": [
   {
+   "id": "da21fc7db2893186",
+   "source": "gemini",
+   "kind": "raw",
+   "title": "Google AI (Gemini): page changed",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": null,
+   "affected": [],
+   "replacement": null,
+   "status": null,
+   "links": [],
+   "text": "January 30, 2027\nJanuary 30, 2027\nJanuary 30, 2027",
+   "first_seen": "2026-12-18",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-18T12:42:43Z"
+  },
+  {
    "id": "2766fc8e7b32d824",
    "source": "cohere",
    "kind": "parsed",
@@ -2395,10 +2413,10 @@
    "id": "153f9c9382f30d43",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2027-04-07: Azure OpenAI: gpt-image-1-mini 2025-10-06",
+   "title": "Model retirement 2027-03-01: Azure OpenAI: gpt-image-1-mini 2025-10-06",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2027-04-07",
+   "shutdown": "2027-03-01",
    "affected": [
     "gpt-image-1-mini 2025-10-06"
    ],
@@ -2407,7 +2425,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-18",
    "baseline": true,
    "seen_at": null
   },
@@ -3834,10 +3852,10 @@
    "id": "4de8a987dbe1e9be",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2027-10-21: Azure OpenAI: gpt-image-2 2026-04-21",
+   "title": "Model retirement 2027-03-01: Azure OpenAI: gpt-image-2 2026-04-21",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2027-10-21",
+   "shutdown": "2027-03-01",
    "affected": [
     "gpt-image-2 2026-04-21"
    ],
@@ -3846,7 +3864,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-18",
    "baseline": true,
    "seen_at": null
   },
@@ -4248,10 +4266,10 @@
    "id": "5a84009a096a31b2",
    "source": "azure",
    "kind": "parsed",
-   "title": "Model retirement 2027-06-16: Azure OpenAI: gpt-image-1.5 2025-12-16",
+   "title": "Model retirement 2027-03-01: Azure OpenAI: gpt-image-1.5 2025-12-16",
    "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
    "announced": null,
-   "shutdown": "2027-06-16",
+   "shutdown": "2027-03-01",
    "affected": [
     "gpt-image-1.5 2025-12-16"
    ],
@@ -4260,7 +4278,7 @@
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-18",
    "baseline": true,
    "seen_at": null
   },
