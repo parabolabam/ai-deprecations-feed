@@ -1,6 +1,64 @@
 {
  "records": [
   {
+   "id": "135d7a8b97e2c237",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-11-04: Azure OpenAI: gpt-image-2.6-sunburst 2026-11-04",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-11-04",
+   "affected": [
+    "gpt-image-2.6-sunburst 2026-11-04"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-19",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-19T12:01:28Z"
+  },
+  {
+   "id": "383b433dba3c1cbc",
+   "source": "azure",
+   "kind": "parsed",
+   "title": "Model retirement 2027-11-04: Azure OpenAI: gpt-image-2.6-flare 2026-11-04",
+   "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/concepts/model-retirement-schedule",
+   "announced": null,
+   "shutdown": "2027-11-04",
+   "affected": [
+    "gpt-image-2.6-flare 2026-11-04"
+   ],
+   "replacement": null,
+   "status": "GA",
+   "links": [],
+   "text": null,
+   "first_seen": "2026-12-19",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-19T12:01:28Z"
+  },
+  {
+   "id": "58a98a949bf616ca",
+   "source": "gemini",
+   "kind": "raw",
+   "title": "Google AI (Gemini): page changed",
+   "url": "https://aistudio.google.com/docs/deprecations",
+   "announced": null,
+   "shutdown": null,
+   "affected": [],
+   "replacement": null,
+   "status": null,
+   "links": [],
+   "text": "> [Gemini Carbon rates](/docs/pricing#gemini-4-carbon). New projects cannot\n> [Gemini Carbon migration guide](/docs/whats-new-gemini-4-carbon#migrate-from-gemini-4-argon)\n> [Gemini Neon migration guide](/docs/whats-new-gemini-4-neon#migrate-from-gemini-4).\n`gemini-helium`\nDecember 18, 2026\n</tr>\n<tr>\n<td>\n`gemini-4-live`\n</td>\n<td>\nDecember 2, 2026\n</td>\n<td>\nNo shutdown date announced\n</td>\n<td></td>\n> [Gemini 3.8 Flash rates](/docs/pricing#gemini-3.8-flash).\n> Grounding with Google Search and Grounding with Google Maps also switch from\n> per-prompt to per-query billing, and one prompt can run several queries. See\n> [Counting billed search queries](/docs/google-search#counting-billed-search-queries).\n> Update your model string to `gemini-3.8-flash` and review the breaking API\n> changes in the\n> at [Gemini 3.5 Flash-Lite rates](/docs/pricing#gemini-3.5-flash-lite).\n> Grounding with Google Search and Grounding with Google Maps also switch from\n> per-prompt to per-query billing, and one prompt can run several queries. See\n> [Counting billed search queries](/docs/google-search#counting-billed-search-queries).\n> Update your model string to `gemini-3.5-flash-lite` and review the breaking API\n> changes",
+   "first_seen": "2026-12-19",
+   "updated": null,
+   "baseline": false,
+   "seen_at": "2026-12-19T12:01:28Z"
+  },
+  {
    "id": "da21fc7db2893186",
    "source": "gemini",
    "kind": "raw",
@@ -1932,12 +1990,12 @@
    "affected": [
     "gpt-4o 2024-11-20"
    ],
-   "replacement": "gpt-5.1",
+   "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5.1 (2025-11-13)",
    "status": "Legacy",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -2420,12 +2478,12 @@
    "affected": [
     "gpt-image-1-mini 2025-10-06"
    ],
-   "replacement": null,
+   "replacement": "gpt-image-2.6-flare",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -3859,12 +3917,12 @@
    "affected": [
     "gpt-image-2 2026-04-21"
    ],
-   "replacement": null,
+   "replacement": "gpt-image-2.6-flare or gpt-image-2.6-sunburst",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -4191,12 +4249,12 @@
    "affected": [
     "gpt-4o 2024-08-06"
    ],
-   "replacement": "gpt-5.1",
+   "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5.1 (2025-11-13)",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -4273,12 +4331,12 @@
    "affected": [
     "gpt-image-1.5 2025-12-16"
    ],
-   "replacement": null,
+   "replacement": "gpt-image-2.6-flare",
    "status": "GA",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": "2026-12-18",
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -7226,12 +7284,12 @@
    "affected": [
     "gpt-4o-mini 2024-07-18"
    ],
-   "replacement": null,
+   "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5-mini (2025-08-07)",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
@@ -7703,12 +7761,12 @@
    "affected": [
     "gpt-4.1-mini 2025-04-14"
    ],
-   "replacement": null,
+   "replacement": "Global and Data Zone: gpt-6-luna (2026-09-22)Regional: gpt-5-mini (2025-08-07)",
    "status": "Deprecated",
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-19",
    "baseline": true,
    "seen_at": null
   },
