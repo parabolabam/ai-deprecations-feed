@@ -2,7 +2,7 @@
  "heartbeat": "2026-12-21",
  "sources": {
   "anthropic": {
-   "changed": "2026-12-19",
+   "changed": "2026-12-22",
    "count": 22,
    "error": null,
    "since": "2026-11-22",
@@ -44,7 +44,7 @@
    "state": "ok"
   },
   "openai": {
-   "changed": "2026-12-21",
+   "changed": "2026-12-22",
    "count": 158,
    "error": null,
    "since": "2026-11-22",

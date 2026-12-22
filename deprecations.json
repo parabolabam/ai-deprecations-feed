@@ -1930,12 +1930,12 @@
    "affected": [
     "claude-opus-4-5-20251101"
    ],
-   "replacement": "claude-opus-5-5",
+   "replacement": "claude-opus-5-6 or claude-opus-5-5",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-24",
-   "updated": null,
+   "updated": "2026-12-22",
    "baseline": false,
    "seen_at": "2026-11-24T06:29:23Z"
   },
@@ -8314,12 +8314,12 @@
    "affected": [
     "claude-sonnet-4-5-20250929"
    ],
-   "replacement": "claude-sonnet-5-5",
+   "replacement": "claude-sonnet-5-6",
    "status": null,
    "links": [],
    "text": null,
    "first_seen": "2026-11-22",
-   "updated": null,
+   "updated": "2026-12-22",
    "baseline": true,
    "seen_at": null
   },
