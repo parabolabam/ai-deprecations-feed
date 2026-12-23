@@ -9,8 +9,8 @@
    "state": "ok"
   },
   "azure": {
-   "changed": "2026-12-19",
-   "count": 172,
+   "changed": "2026-12-23",
+   "count": 167,
    "error": null,
    "since": "2026-11-22",
    "state": "ok"
